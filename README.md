@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-tirupati-resume-template?ref=github)
 
-![IIT Tirupati Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1d-89c5-752f-885b-19a91ac7c1db/1796813313981.webp)
+![IIT Tirupati Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1d-89c5-752f-885b-19a91ac7c1db/1796813313981.webp)
 
 [Download the sample PDF](iit-tirupati-resume-template.pdf)
 
